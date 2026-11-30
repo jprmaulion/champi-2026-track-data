@@ -1,0 +1,42 @@
+{
+  "raw_lines": 43,
+  "positions": 41,
+  "dropped_lines": [
+    {
+      "line": 39,
+      "iso_time": "2026-10-23 18:00",
+      "wind_kt": 35,
+      "depth": "M"
+    },
+    {
+      "line": 41,
+      "iso_time": "2026-10-24 00:00",
+      "wind_kt": 45,
+      "depth": "M"
+    }
+  ],
+  "first_position_utc": "2026-10-14 12:00",
+  "last_position_utc": "2026-10-24 12:00",
+  "r34_zeros_to_blank": 21,
+  "consistency_rules_broken": 0,
+  "ibtracs_shared_times": 31,
+  "ibtracs_identical": {
+    "lat": 31,
+    "lon": 31,
+    "wind_kt": 5,
+    "pres_hpa": 31
+  },
+  "ibtracs_max_wind_difference_kt": 2.0,
+  "land": {
+    "features_in": 1420,
+    "polygons_in": 1421,
+    "features_out": 278,
+    "polygons_out": 278,
+    "size_in_kb": 1598,
+    "size_out_kb": 425
+  },
+  "md5": {
+    "champi_2026_track.csv": "fdcdada702fe9fa852eee88da3785149",
+    "land_wpac.geojson": "aa8c5dd742e14ed4924c996d98de81b0"
+  }
+}

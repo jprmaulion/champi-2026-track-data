@@ -1,0 +1,3 @@
+line,iso_time,tech,lat,lon,wind_kt,pres_hpa,rad_kt,poci_hpa,roci_nm,rmw_nm,r34_ne_nm,r34_se_nm,r34_sw_nm,r34_nw_nm,stormname,depth
+39,2026-10-23 18:00:00,BEST,24.6,122.3,35,951,34,1007,290,40,35,100,90,85,CHAMPI,M
+41,2026-10-24 00:00:00,BEST,24.8,123.3,45,968,34,1006,270,35,35,80,80,65,CHAMPI,M

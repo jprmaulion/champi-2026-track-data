@@ -1,0 +1,9 @@
+rule,positions_breaking_it
+"positions every 6 hours, no gaps",0
+no repeated times,0
+wind in 5-knot steps,0
+central pressure below the edge pressure,0
+eyewall radius smaller than the storm's edge (RMW < ROCI),0
+gale-force radii within the storm's edge (R34 <= ROCI),0
+no gale-force radii while wind is below 34 kt,0
+gale-force radii present once wind is 50 kt or more,0
